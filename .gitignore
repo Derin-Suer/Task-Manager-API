@@ -1,2 +1,10 @@
+# client
+client/node_modules/
+client/dist/
+client/.env
+client/.env.production
+client/.env.local
+
+# root
+node_modules/
 .env
-node_modules
