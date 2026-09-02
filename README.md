@@ -142,26 +142,6 @@ CORS on the API is restricted to the production frontend origin.
 
 ---
 
-## Security notes
-
-This project implements core security practices — password hashing, JWT-based auth, HTTPS on all endpoints, and per-user data scoping. It's built as a learning and portfolio project rather than a hardened production system, and there are a few known gaps that would be addressed before handling real user data at scale:
-
-- **No rate limiting** on auth endpoints (planned: `express-rate-limit`)
-- **Limited input validation** beyond schema-level requirements (planned: `express-validator`)
-- **No JWT revocation** — tokens remain valid until expiry (7 days) even after logout
-- **Database network access** is currently open (`0.0.0.0/0`) at the Atlas network layer, relying on authentication rather than IP restriction
-
----
-
-## Roadmap
-
-- [ ] GitHub Actions CI/CD pipeline (test → build → deploy on merge to `main`)
-- [ ] Rate limiting on authentication routes
-- [ ] Request validation middleware
-- [ ] Refresh token / logout revocation flow
-- [ ] Kubernetes deployment variant for orchestration practice
-
----
 
 ## License
 
